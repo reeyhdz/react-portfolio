@@ -34,7 +34,7 @@ export default {
       title: "Tec.mx",
       description: "Web Design | Web Development",
       imageSrc: "/static/images/tecmx.png",
-      url: "http://tec.mx/es/profesional",
+      url: "https://tec.mx/es/profesional",
     },
     {
       title: "Tec Contact Hub",
